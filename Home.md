@@ -4,7 +4,8 @@ Este proyecto es desarrollado por:
 * Enrique (Desarrollador)
 * Carol (Desarrollador)
 * Nacho (Desarrollador)
-Este proyecto tiene las siguientes funcionalidades:
+
+## Este proyecto tiene las siguientes funcionalidades:
 ## Array
 * Calcular máximo 
 * Calcular mínimo 
